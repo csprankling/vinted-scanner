@@ -115,3 +115,6 @@ vinted_items.txt
 
 # Local reverse-engineering artifacts
 APK/
+Config.py
+venv/
+*.log
